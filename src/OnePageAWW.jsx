@@ -463,8 +463,7 @@ function Footer() {
 					</a>
 				</div>
 				<p className='text-neutral-600 dark:text-neutral-400'>
-					© {new Date().getFullYear()} AfroWomen Workshops — Tous droits
-					réservés
+					© {new Date().getFullYear()} React-Wordpress — Tous droits réservés
 				</p>
 			</div>
 		</footer>
@@ -472,8 +471,8 @@ function Footer() {
 }
 
 export default function OnePageAWW({
-	title = "AfroWomen Workshops",
-	email = "contact@afrowomenworkshops.com",
+	title = "React-Wordpress",
+	email = "contact@React-Wordpress.com",
 	heroVariant = "classic", // ← défaut
 	heroImage = "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1600", // ← défaut
 }) {
