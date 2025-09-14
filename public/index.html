@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>React-Wordpress — Preview</title>
+		<script src="https://cdn.tailwindcss.com"></script>
+		<script>
+			tailwind.config = { darkMode: "class" };
+		</script>
+		<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+		<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+	</head>
+	<body
+		class="bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100"
+	>
+		<div id="root"></div>
+		<!-- Load the built IIFE from /app.iife.js after running: npm run build -->
+		<script src="/app.iife.js"></script>
+		<script>
+			(function mount() {
+				if (!window.AWW || !window.React || !window.ReactDOM)
+					return console.warn("Build not found. Run: yarn build:wp");
+				const el = document.getElementById("root");
+				window.ReactDOM.createRoot(el).render(
+					window.React.createElement(window.AWW, {
+						heroVariant: "classic", // "classic" ou "modern"
+						heroImage:
+							"https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1600",
+					})
+				);
+			})();
+		</script>
+	</body>
+</html>
